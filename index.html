@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лабораторна робота №8 — Flexbox</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="shop-frame">
+      <div class="awning">
+        <div class="awning-scallop">
+          <span></span><span></span><span></span> <span></span><span></span
+          ><span></span> <span></span><span></span><span></span> <span></span
+          ><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="shop-header">
+        <h1>Лабораторна робота №8</h1>
+        <div class="subtitle">✦ Flexbox ✦</div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="shop-body">
+        <section>
+          <h2>Частина 2 — Меню за зразком</h2>
+
+          <p class="example-label">a) flex-start (за замовчуванням)</p>
+          <div class="demo-box">
+            <ul class="nav nav-a">
+              <li>Home</li>
+              <li>About company</li>
+              <li>Information</li>
+              <li>About us</li>
+            </ul>
+          </div>
+
+          <p class="example-label">b) flex-end — елементи справа</p>
+          <div class="demo-box">
+            <ul class="nav nav-b">
+              <li>About us</li>
+              <li>Information</li>
+              <li>About company</li>
+              <li>Home</li>
+            </ul>
+          </div>
+
+          <p class="example-label">c) center — елементи по центру</p>
+          <div class="demo-box">
+            <ul class="nav nav-c">
+              <li>Home</li>
+              <li>About company</li>
+              <li>Information</li>
+              <li>About us</li>
+            </ul>
+          </div>
+
+          <p class="example-label">
+            d) flex-wrap + space-between + align-items:stretch
+          </p>
+          <div class="demo-box">
+            <ul class="nav nav-d">
+              <li>Home</li>
+              <li>About company</li>
+              <li>Information on how to get to us</li>
+              <li>About us</li>
+            </ul>
+          </div>
+
+          <p class="example-label">
+            e) flex-wrap + justify:center + align-items:center
+          </p>
+          <div class="demo-box">
+            <ul class="nav nav-e">
+              <li>Home</li>
+              <li>About company</li>
+              <li>Information on how to get to us</li>
+              <li>About us</li>
+            </ul>
+          </div>
+
+          <p class="example-label">
+            f) flex-wrap + justify:flex-end + align-items:flex-end
+          </p>
+          <div class="demo-box">
+            <ul class="nav nav-f">
+              <li>Home</li>
+              <li>About company</li>
+              <li>Information on how to get to us</li>
+              <li>About us</li>
+            </ul>
+          </div>
+
+          <p class="example-label">
+            g) flex-direction:row-reverse + align-items:flex-end
+          </p>
+          <div class="demo-box">
+            <ul class="nav nav-g">
+              <li>Home</li>
+              <li>About company</li>
+              <li>Information on how to get to us</li>
+              <li>About us</li>
+            </ul>
+          </div>
+
+          <p class="example-label">h) flex-wrap — два рядки</p>
+          <div class="demo-box">
+            <ul class="nav nav-h">
+              <li>Home</li>
+              <li>About company</li>
+              <li>Information on how to get to us</li>
+              <li>About us</li>
+              <li>Products</li>
+              <li>Our successes</li>
+              <li>Our employees</li>
+              <li>Our salaries</li>
+            </ul>
+          </div>
+
+          <p class="example-label">
+            i) flex-direction:column — вертикальне меню
+          </p>
+          <div class="demo-box">
+            <ul class="nav nav-i">
+              <li>Home</li>
+              <li>About company</li>
+              <li>Information on how to get to us</li>
+              <li>About us</li>
+              <li>Products</li>
+              <li>Our successes</li>
+              <li>Our employees</li>
+              <li>Our salaries</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Частина 3 — Рівномірний розподіл (без @media)</h2>
+          <div class="demo-box">
+            <ul class="flex-container">
+              <li class="flex-item">1</li>
+              <li class="flex-item">2</li>
+              <li class="flex-item">3</li>
+              <li class="flex-item">4</li>
+              <li class="flex-item">5</li>
+              <li class="flex-item">6</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Частина 4 — Адаптивна навігація (без @media)</h2>
+          <p class="example-label">
+            Велике вікно → справа; середнє → центр; маленьке → колонка
+          </p>
+          <div class="demo-box">
+            <ul class="nav4">
+              <li>Home</li>
+              <li>About</li>
+              <li>Products</li>
+              <li>Contact</li>
+            </ul>
+          </div>
+          <p class="helper-text">
+            Змініть ширину вікна браузера: при звуженні елементи переходять у
+            wrap.
+          </p>
+        </section>
+
+          <h2>Частина 5.1 — Триколончатий макет (без @media)</h2>
+          <div class="demo-box">
+            <div class="layout-wrapper">
+              <header class="layout-header">Header</header>
+              <aside class="layout-aside1">Aside 1</aside>
+              <main class="layout-main">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic
+                dicta quisquam asperiores nobis molestiae doloremque ea mollitia
+                illum non itaque. Dicta consectetur atque laborum iure
+                exercitationem voluptatibus ea hic unde?
+              </main>
+              <aside class="layout-aside2">Aside 2</aside>
+              <footer class="layout-footer">Footer</footer>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Частина 5.2 — Триколончатий макет (з @media)</h2>
+          <div class="demo-box">
+            <div class="layout2-wrapper">
+              <header class="layout2-header">Header</header>
+              <div class="layout2-middle">
+                <aside class="layout2-aside1">Aside 1</aside>
+                <main class="layout2-main">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic
+                  dicta quisquam asperiores nobis molestiae doloremque ea
+                  mollitia illum non itaque. Dicta consectetur atque laborum
+                  iure exercitationem voluptatibus ea hic unde?
+                </main>
+                <aside class="layout2-aside2">Aside 2</aside>
+              </div>
+              <footer class="layout2-footer">Footer</footer>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="divider"></div>
+      <div class="shop-footer">✦ Лабораторна робота №8 · Flexbox в CSS ✦</div>
+    </div>
+  </body>
+</html>
